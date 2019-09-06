@@ -3,10 +3,6 @@
 * Prevenir incoherencias en el proyecto
 * Mantener los documentos actualizados
 
-# Resultado
-* Bitácora de los cambios actualizados
-* Documentación pertinente actualizada
-
 # Criterios de entrada
 * Mayoría de los miembros del equipo presente
 * Propuesta de cambio preparada (¿Por qué? y ¿Para qué? el cambio)
@@ -29,7 +25,7 @@
     <tbody>
         <tr>
             <td>
-                Presentación
+                1.- Presentación
             </td>
             <td>
                 <ul>
@@ -44,7 +40,7 @@
         </tr>
         <tr>
             <td>
-                Argumentación
+                2.- Argumentación
             </td>
             <td>
                 <ul>
@@ -57,7 +53,7 @@
         </tr>
         <tr>
             <td>
-                Aprobación
+                3.- Aprobación
             </td>
             <td>
                 <ul>
@@ -70,12 +66,12 @@
         </tr>
         <tr>
             <td>
-                Actualización de documentos
+                4.- Actualización de documentos
             </td>
             <td>
                 <ul>
                     <li>Actualizar documentación</li>
-                    <li>Registrar cambio en bitácora <a href="#">Ver guía</li>  
+                    <li>Registrar cambio en bitácora <a href="#">Ver guía</a></li>  
                 </ul>
             </td>
             <td>
@@ -84,3 +80,7 @@
         </tr>
     </tbody>
 </table>
+
+# Resultado
+* Bitácora de los cambios actualizados
+* Documentación pertinente actualizada
