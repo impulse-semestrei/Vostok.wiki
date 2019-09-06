@@ -1,21 +1,21 @@
 # Propósito
--Establecer requerimientos que vayan apegados a las necesidades.
+* Establecer requerimientos que vayan apegados a las necesidades.
 
 # Criterios de entrada
--Mayoría del equipo presente.
--Haber tenido sesión con cliente.
--Tener clara necesidad del cliente.
--Entender completamente el BPD relacionado con la necesidad.
+* Mayoría del equipo presente.
+* Haber tenido sesión con cliente.
+* Tener clara necesidad del cliente.
+* Entender completamente el BPD relacionado con la necesidad.
 
 # Tabla de especificación
 <table>
     <thead>
         <tr>
             <td>
-                <h3>Pasos</h3>
+                <h3>Fases</h3>
             </td>
             <td>
-                <h3>Criterio de paso</h3>
+                <h3>Pasos</h3>
             </td>
             <td>
                 <h3>P.A</h3>
@@ -25,7 +25,7 @@
     <tbody>
         <tr>
             <td>
-                I. Definir
+                1.- Definir
             </td>
             <td>
                 <ul>
@@ -33,7 +33,7 @@
                 </ul>
             </td>
             <td>
-                Rol PA
+                Vacío
             </td>
         </tr>
     </tbody>
