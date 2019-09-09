@@ -73,7 +73,7 @@
                     <li>Determinar estrategias para la mitigación del riesgo.</li>
                     <li>Determinar plan de contigencia (si aplica).</li>
                     <li>Prioritizar riesgos.</li>
-                    <li>Documentar en plantilla.</li>
+                    <li><a href="https://docs.google.com/spreadsheets/d/1i5rMkLEySD3-OFKve6Gk_wSWicV6smhaZyxvSQiHhKc/edit?usp=sharing">Documentar en plantilla.</a></li>
                 </ul>
             </td>
             <td>
