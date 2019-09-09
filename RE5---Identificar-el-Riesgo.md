@@ -34,7 +34,7 @@
                 <ul>
                     <li>Descripción general del riesgo.</li>
                     <li>Identificar fuente del riesgo (externa e interna).</li>
-                    <li>Identificar categoría a la que pertenece el riesgo (revisar lista de categorías).</li>
+                    <li>Identificar categoría a la que pertenece el riesgo <a href= "https://docs.google.com/document/d/1HaAz3fCDw8xfRqnoUkVhq6Os4gfSaw-bbjfl417wulI/edit?usp=sharing">(revisar lista de categorías).</a></li>
                     <li>Identificar condiciones en las que ocurrirá riesgo.</li>
                 </ul>
             </td>
@@ -89,4 +89,4 @@
 </table>
 
 # Resultado
-* Aquí va el resultado del proceso
+* Plan de riesgos actualizado.
