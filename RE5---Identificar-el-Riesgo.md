@@ -7,7 +7,7 @@
 
 # Criterios de entrada
 * Riesgo a tratar( criterios para determinar riesgos).
-* Documentos de riesgos actual.
+* <a href= "https://docs.google.com/document/d/1G2kJqeDuO1Z8-nNuSxm5542742V_n1jwLTHlPsfyVGY/edit?usp=sharing">Documentos de riesgos actual.</a>
 
 # Tabla de especificación
 <table>
