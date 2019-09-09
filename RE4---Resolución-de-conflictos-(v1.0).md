@@ -84,5 +84,5 @@
 </table>
 
 # Resultado
-*Minuta 
-*Documento de compromiso.
+* Minuta 
+* Documento de compromiso.
