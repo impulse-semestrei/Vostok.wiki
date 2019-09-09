@@ -30,7 +30,6 @@
                 1.-Identificación
             </td>
             <td>
-                Contenido de criterios de paso
                 <ul>
                     <li>Descripción general del riesgo.</li>
                     <li>Identificar fuente del riesgo (externa e interna).</li>
@@ -41,9 +40,9 @@
             <td>
                 <ul>
                     <li>PP 2.2</li>
-                    <li>RSK</li>
-                    <li>RSK</li>
-                    <li>RSK</li>
+                    <li>RSK 1.1 2.1</li>
+                    <li>RSK 1.1 2.1 1.2</li>
+                    <li>RSK 1.1 2.1</li>
                 </ul>
             </td>
         </tr>
@@ -59,8 +58,8 @@
             </td>
             <td>
                <ul>
-                    <li>RSK - PP2.2</li>
-                    <li>RSK - PP 2.2</li>
+                    <li>RSK 1.2 2.1- PP2.2</li>
+                    <li>RSK 1.2 2.1- PP 2.2</li>
                 </ul>
             </td>
         </tr>
@@ -78,10 +77,10 @@
             </td>
             <td>
                 <ul>
-                    <li>RSK</li>
-                    <li>RSK</li>
-                    <li>RSK - PP 2.2</li>
-                    <li>RSK</li>
+                    <li>RSK 2.2 2.3</li>
+                    <li>RSK 2.2 2.3</li>
+                    <li>RSK 2.2 2.3 - PP 2.2</li>
+                    <li>RSK 2.2 2.3</li>
                 </ul>
             </td>
         </tr>
