@@ -6,10 +6,10 @@
 # Criterios de entrada
 * Documento de requisitos actual
 * Petición de cambio de requerimientos (link a guía)
-*Mayoría del equipo presente
-*Work item list actual
-*Plan de trabajo actual
-*Bitácora de trabajo actual.
+* Mayoría del equipo presente
+* Work item list actual
+* Plan de trabajo actual
+* Bitácora de trabajo actual.
 
 
 
@@ -79,8 +79,8 @@
 </table>
 
 #Resultado
-*Lista de requisitos actualizado
-*Plan de trabajo actualizado
-*Work item list actualizada
-*Bitácora actualizada
-*Matriz de trazabilidad
+* Lista de requisitos actualizado
+* Plan de trabajo actualizado
+* Work item list actualizada
+* Bitácora actualizada
+* Matriz de trazabilidad
