@@ -78,9 +78,9 @@
     </tbody>
 </table>
 
-# Resultado
-*Lista de requisitos actualizado.
-*Plan de trabajo actualizado.
-*Work item list actualizada.
-*Bitácora actualizada.
-*Matriz de trazabilidad.
+#Resultado
+*Lista de requisitos actualizado
+*Plan de trabajo actualizado
+*Work item list actualizada
+*Bitácora actualizada
+*Matriz de trazabilidad
