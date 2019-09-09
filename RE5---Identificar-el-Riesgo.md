@@ -6,8 +6,8 @@
 * Tener un plan de mtigación y contingencia en caso de que el riesgo ocurra.
 
 # Criterios de entrada
-* Riesgo a tratar( criterios para determinar riesgos).
-* <a href= "https://docs.google.com/document/d/1G2kJqeDuO1Z8-nNuSxm5542742V_n1jwLTHlPsfyVGY/edit?usp=sharing">Documentos de riesgos actual.</a>
+* El riesgo debe impactar directamente o indirectamente la trayectoria de los objetivos del proyecto.
+* Documentos de riesgos actual.
 
 # Tabla de especificación
 <table>
