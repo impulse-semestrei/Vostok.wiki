@@ -36,8 +36,35 @@
                 Vacío
             </td>
         </tr>
+        <tr>
+          <td>
+                2.- Argumentación
+            </td>
+            <td>
+                <ul>
+                    <li>Revisar lista de criterios para definir requisito</li>
+                </ul>
+            </td>
+            <td>
+                Vacío
+            </td>
+        </tr>
+        <tr>
+            <td>
+                3.- Aprobación
+            </td>
+            <td>
+                <ul>
+                    <li>Determinar si es o no requisito en base a AC.</li>
+                    <li>Agregar requisito y necesidad correspondiente a la tabla (mapeo)</li>
+                </ul>
+            </td>
+            <td>
+                Vacío
+            </td>
+        </tr>
     </tbody>
 </table>
 
 # Resultado
- Lista de requisitos.
+ Lista de requisitos a aprobar actualizada.
