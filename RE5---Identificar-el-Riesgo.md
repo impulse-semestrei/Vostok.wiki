@@ -27,7 +27,7 @@
     <tbody>
         <tr>
             <td>
-                1.- Identificación
+                1.-Identificación
             </td>
             <td>
                 Contenido de criterios de paso
