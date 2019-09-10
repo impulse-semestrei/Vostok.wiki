@@ -33,7 +33,7 @@
                 <ul>
                     <li>Descripción general del riesgo.</li>
                     <li>Identificar fuente del riesgo (externa e interna).</li>
-                    <li>Identificar categoría a la que pertenece el riesgo, las categorías son las siguientes:
+                    <li>Identificar categoría a la que pertenece el riesgo. Las categorías son las siguientes:
                     <ol>
                     <li> Project risk management. (PRM)</li>
                     <li> Technical performance risk. (TPR)</li>
