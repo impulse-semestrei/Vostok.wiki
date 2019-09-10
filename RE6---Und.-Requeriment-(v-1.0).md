@@ -43,6 +43,7 @@
             <td>
                 <ul>
                     <li>Revisar lista de criterios para definir user stories(link)</li>
+
                 </ul>
             </td>
             <td>
@@ -56,7 +57,7 @@
             <td>
                 <ul>
                     <li>Determinar si es o no user story en base a caracteristicas(link).</li>
-                    <li>Agregar user story y necesidad correspondiente a la tabla (mapeo)</li>
+                    https://github.com/impulse-semestrei/Rescate/wiki/Check-list-requeriments
                 </ul>
             </td>
             <td>
