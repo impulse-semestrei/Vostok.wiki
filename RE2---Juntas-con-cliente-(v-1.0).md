@@ -11,6 +11,7 @@
 * Tener preparados los materiales para mostrar los avances al cliente
 * Listado de requisitos por aprobar
 * Backlog actualizado en formato entendible para el cliente
+* Formato de retroalimentación de junta correspondiente listo para usarse
 
 # Tabla de especificación
 <table>
@@ -53,9 +54,9 @@
                     <li>Mostrar avances y recibir su retroalimentación</li>
                     <li>Si existe algún cambio de necesidades registrarlo en el listado de <a href="#">correcciones y adiciones</a></li>
                     <li>Mostrar listado de requisitos a aprobar y recibir su aprobación y retroalimentación</li>
-                    <li>Registrar retroalimentación aquí</li>
+                    <li>Registrar retroalimentación en <a href="#">formato de retroalimentación</a></li>
                     <li>Para requisitos aprobados, priorizar requisitos con el cliente de acuerdo a su criterio </li>
-                    <li>Actualizar listado de requisitos respecto la prioridad previamente asignada</li> 
+                    <li>Actualizar backlog respecto a la prioridad previamente asignada</li> 
                 </ul>
             </td>
             <td>
@@ -68,8 +69,6 @@
             </td>
             <td>
                 <ul>
-                    <li>Solicitar retroalimentación y validación de avances</li>
-                    <li>Solicitar aprobación de requisitos</li>
                     <li>Aclarar dudas</li>
                     <li>Solicitar información y material necesario para el desarrollo del siguiente avance</li>
                 </ul>
@@ -102,6 +101,6 @@
 * Minuta
 * Lista de correcciones y adiciones
 * Firma de funcionalidades
-* Plan de trabajo actualizado y priorizado
+* Backlog actualizado y priorizado
 * Listado de requisitos actualizado
 * Retroalimentación de cliente 
