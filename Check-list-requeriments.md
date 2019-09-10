@@ -49,9 +49,6 @@ Criterios de aceptación de requerimientos
                     <li>Verificar que estemos dentro del tiempo después de que hable cada miembro</li>
                 </ul>
             </td>
-            <td>
-                Vacío
-            </td>
         </tr>
         <tr>
             <td>
@@ -62,9 +59,6 @@ Criterios de aceptación de requerimientos
                     <li>Responsable de <i>To do list</i> actualiza <i>To do list</i></li>
                     <li>Revisar <a href="#">riesgos</a></li>
                 </ul>
-            </td>
-            <td>
-                Vacío
             </td>
         </tr>
         <tr>
