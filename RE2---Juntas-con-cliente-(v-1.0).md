@@ -50,8 +50,12 @@
             <td>
                 <ul>
                     <li>Mostrar porcentaje de progreso</li>
-                    <li>Mostrar avances</li>
-                    <li>Mostrar listado de requisitos a aprobar</li>
+                    <li>Mostrar avances y recibir su retroalimentación</li>
+                    <li>Si existe algún cambio de necesidades registrarlo en el listado de <a href="#">correcciones y adiciones</a></li>
+                    <li>Mostrar listado de requisitos a aprobar y recibir su aprobación y retroalimentación</li>
+                    <li>Registrar retroalimentación aquí</li>
+                    <li>Para requisitos aprobados, priorizar requisitos con el cliente de acuerdo a su criterio </li>
+                    <li>Actualizar listado de requisitos respecto la prioridad previamente asignada</li> 
                 </ul>
             </td>
             <td>
@@ -68,8 +72,6 @@
                     <li>Solicitar aprobación de requisitos</li>
                     <li>Aclarar dudas</li>
                     <li>Solicitar información y material necesario para el desarrollo del siguiente avance</li>
-                    <li>Si existe algún cambio de necesidades registrarlo en el listado de <a href="#">correcciones y adiciones</a></li>
-                    <li>Para requisitos aprobados, priorizar requisitos con el cliente de acuerdo a su criterio </li>
                 </ul>
             </td>
             <td>
@@ -102,3 +104,4 @@
 * Firma de funcionalidades
 * Plan de trabajo actualizado y priorizado
 * Listado de requisitos actualizado
+* Retroalimentación de cliente 
