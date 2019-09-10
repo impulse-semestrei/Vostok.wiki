@@ -94,5 +94,14 @@ Criterios de aceptación de requerimientos
              Se puede llevar acabo en un dia
             </td>
         </tr>
+        </tr>
+           <tr>
+            <td>
+             <span></span>
+            </td>
+            <td>
+             Es independiente
+            </td>
+        </tr>
     </tbody>
 </table>
