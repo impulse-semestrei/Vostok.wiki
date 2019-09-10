@@ -68,3 +68,4 @@
 
 # Resultado
  Lista de user stories a aprobar actualizada.
+Tabla de mapeo de necesidades actualizada
