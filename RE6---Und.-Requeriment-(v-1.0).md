@@ -43,7 +43,6 @@
             <td>
                 <ul>
                     <li>Revisar lista de criterios para definir user stories(link)</li>
-
                 </ul>
             </td>
             <td>
