@@ -1,7 +1,10 @@
 # Propósito
-* Todos los presentes (aquí ya no entendí que seguía en la foto por la luz)
+* Tener conocimiento del estado actual del equipo
+* Actualizar plan de trabajo
+
 
 # Criterios de entrada
+* Todos los presentes deben de estar de pie
 * T.M que no tengan alguna emergencia deben estar puntuales y presentes de alguna forma
 * _To do list_ actualizado
 * _TimeLogs_ y _Burndown Chart_ actualizados y revisados
