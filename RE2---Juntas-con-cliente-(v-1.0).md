@@ -49,6 +49,7 @@
                 <ul>
                     <li>Mostrar porcentaje de progreso</li>
                     <li>Mostrar avances</li>
+                    <li>Mostrar listado de requisitos</li>
                 </ul>
             </td>
             <td>
