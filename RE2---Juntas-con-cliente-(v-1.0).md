@@ -2,11 +2,13 @@
 * Informar el estado del proyecto
 * Obtener información adicional
 * Validar avance presentado y obtener retroalimentación
+* Mantener consistente el listado de requisitos
 
 # Criterios de entrada
 * P.O y cliente presentes y puntuales
 * Haber planeado dudas concretas
 * Tener preparados los materiales para mostrar los avances al cliente
+* Listado de requisitos 
 
 # Tabla de especificación
 <table>
@@ -92,3 +94,5 @@
 * Minuta
 * Lista de correcciones y adiciones
 * Firma de funcionalidades
+* Plan de trabajo actualizado
+* Listado de requisitos actualizado
