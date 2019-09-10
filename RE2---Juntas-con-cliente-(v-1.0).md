@@ -2,13 +2,15 @@
 * Informar el estado del proyecto
 * Obtener información adicional
 * Validar avance presentado y obtener retroalimentación
-* Mantener consistente el listado de requisitos
+* Mantener consistente el listado de requisitos priorizado
+
 
 # Criterios de entrada
 * P.O y cliente presentes y puntuales
 * Haber planeado dudas concretas
 * Tener preparados los materiales para mostrar los avances al cliente
-* Listado de requisitos 
+* Listado de requisitos por aprobar
+* Backlog actualizado en formato entendible para el cliente
 
 # Tabla de especificación
 <table>
@@ -49,7 +51,7 @@
                 <ul>
                     <li>Mostrar porcentaje de progreso</li>
                     <li>Mostrar avances</li>
-                    <li>Mostrar listado de requisitos</li>
+                    <li>Mostrar listado de requisitos a aprobar</li>
                 </ul>
             </td>
             <td>
@@ -63,9 +65,11 @@
             <td>
                 <ul>
                     <li>Solicitar retroalimentación y validación de avances</li>
+                    <li>Solicitar aprobación de requisitos</li>
                     <li>Aclarar dudas</li>
                     <li>Solicitar información y material necesario para el desarrollo del siguiente avance</li>
-                    <li>Si existe algun cambio de requisito ejecutar proceso de <a href="#">cambio de requisitos</a></li>
+                    <li>Si existe algún cambio de necesidades registrarlo en el listado de <a href="#">correcciones y adiciones</a></li>
+                    <li>Para requisitos aprobados, priorizar requisitos con el cliente de acuerdo a su criterio </li>
                 </ul>
             </td>
             <td>
@@ -96,5 +100,5 @@
 * Minuta
 * Lista de correcciones y adiciones
 * Firma de funcionalidades
-* Plan de trabajo actualizado
+* Plan de trabajo actualizado y priorizado
 * Listado de requisitos actualizado
