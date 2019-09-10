@@ -1,12 +1,13 @@
 # Propósito
 * Tener conocimiento del estado actual del equipo
-* Actualizar plan de trabajo
+* Tener conocimiento de actividades realizadas / a realizar del equipo
+* Activar bajo emergencia un plan de contingencia de riesgos
 
 
 # Criterios de entrada
 * Todos los presentes deben de estar de pie
 * T.M que no tengan alguna emergencia deben estar puntuales y presentes de alguna forma
-* _To do list_ actualizado
+* _Backlog_ actualizado
 * _TimeLogs_ y _Burndown Chart_ actualizados y revisados
 * Todos deben de tener preparado lo que van a decir
 * Tener material disponible para consulta y actualización de documentos
@@ -34,7 +35,7 @@
             <td>
                 <ul>
                     <li>Asignar responsable de minuta</li>
-                    <li>Asignar responsable de To do list</li>
+                    <li>Asignar responsable de Backlog</li>
                     <li>Iniciar cronómetro y minuta</li>
                 </ul>
             </td>
@@ -76,7 +77,7 @@
             </td>
             <td>
                 <ul>
-                    <li>Responsable de <i>To do list</i> actualiza <i>To do list</i></li>
+                    <li>Responsable de <i>Backlog</i> actualiza <i>Backlog</i></li>
                     <li>Iniciar proceso de <a href="#">monitoreo de riesgos</a></li>
                 </ul>
             </td>
@@ -106,4 +107,4 @@
 # Resultado
 * Plan de trabajo actualizado
 * Minuta actualizada
-* _To do list_ actualizada
+* _Backlog_ actualizada
