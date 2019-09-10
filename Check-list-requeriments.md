@@ -27,7 +27,7 @@ Criterios de aceptación de requerimientos
         </tr>
         <tr>
             <td>
-               
+               d
             </td>
             <td>
                 <ul>
@@ -52,7 +52,7 @@ Criterios de aceptación de requerimientos
         </tr>
         <tr>
             <td>
-               
+               d
             </td>
             <td>
                 <ul>
@@ -63,7 +63,7 @@ Criterios de aceptación de requerimientos
         </tr>
         <tr>
             <td>
-               
+               d
             </td>
             <td>
                 <ul>
