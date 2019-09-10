@@ -34,7 +34,7 @@
             <td>
                 <ul>
                     <li>Asignar responsable de minuta</li>
-                    <li>Asignar responsable de (no entendí que decía la foto)</li>
+                    <li>Asignar responsable de To do list</li>
                     <li>Iniciar cronómetro y minuta</li>
                 </ul>
             </td>
