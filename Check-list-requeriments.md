@@ -15,7 +15,7 @@ Criterios de aceptación de requerimientos
     <tbody>
         <tr>
             <td>
-             hola
+             <span></span>
             </td>
         
         </tr>
