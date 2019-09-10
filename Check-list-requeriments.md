@@ -17,7 +17,11 @@ Criterios de aceptación de requerimientos
             <td>
              <span></span>
             </td>
-        
+        </tr>
+        <tr>
+            <td>
+             <span></span>
+            </td>
         </tr>
         
     </tbody>
