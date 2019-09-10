@@ -24,9 +24,6 @@ Criterios de aceptación de requerimientos
                     <li>Iniciar cronómetro y minuta</li>
                 </ul>
             </td>
-            <td>
-                M.A
-            </td>
         </tr>
         <tr>
             <td>
@@ -82,14 +79,7 @@ Criterios de aceptación de requerimientos
                     <li>Parar cronómetro de la minuta</li>
                 </ul>
             </td>
-            <td>
-                M.A
-            </td>
+     
         </tr>
     </tbody>
 </table>
-
-# Resultado
-* Plan de trabajo actualizado
-* Minuta actualizada
-* _To do list_ actualizada
