@@ -69,5 +69,30 @@ Criterios de aceptación de requerimientos
              Trazable
             </td>
         </tr>
+         <tr>
+            <td>
+             <span></span>
+            </td>
+            <td>
+             Identificada como prioridad por el cliente
+            </td>
+        </tr>
+           <tr>
+            <td>
+             <span></span>
+            </td>
+            <td>
+             Genera valor al negocio
+            </td>
+        </tr>
+         </tr>
+           <tr>
+            <td>
+             <span></span>
+            </td>
+            <td>
+             Se puede llevar acabo en un dia
+            </td>
+        </tr>
     </tbody>
 </table>
