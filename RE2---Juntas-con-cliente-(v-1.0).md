@@ -65,6 +65,7 @@
                     <li>Solicitar retroalimentación y validación de avances</li>
                     <li>Aclarar dudas</li>
                     <li>Solicitar información y material necesario para el desarrollo del siguiente avance</li>
+                    <li>Si existe algun cambio de requisito ejecutar proceso de cambio de requisitos</li>
                 </ul>
             </td>
             <td>
