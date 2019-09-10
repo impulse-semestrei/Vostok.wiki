@@ -4,75 +4,11 @@
     <tbody>
         <tr>
             <td>
-                1.- Preparación de junta
-            </td>
-            <td>
                 <ul>
-                    <li>Asignar responsable de minuta</li>
-                    <li>Asignar responsable de (no entendí que decía la foto)</li>
-                    <li>Iniciar cronómetro y minuta</li>
+                      <input type="checkbox" name="vehicle" value="Bike"> I have a bike<br>
+                      <input type="checkbox" name="vehicle" value="Bike"> I have a bike<br>
+                      <input type="checkbox" name="vehicle" value="Bike"> I have a bike<br>
                 </ul>
-            </td>
-            <td>
-                M.A
-            </td>
-        </tr>
-        <tr>
-            <td>
-                2.- Presentación
-            </td>
-            <td>
-                <ul>
-                    <li>
-                        Cada miembro expone al equipo los puntos: 
-                        <ul>
-                             <li>
-                                  ¿Qué hice ayer?
-                             </li>
-                             <li>
-                                  ¿Qué voy a hacer hoy?
-                             </li>
-                             <li>
-                                  ¿Hay algo qué me está costando?
-                             </li>
-                        </ul>
-                    </li>
-                    <li>Responsable <i>To do list</i> anota los puntos importantes de cada miembro después de que hable</li>
-                    <li>Verificar que estemos dentro del tiempo después de que hable cada miembro</li>
-                </ul>
-            </td>
-            <td>
-                Vacío
-            </td>
-        </tr>
-        <tr>
-            <td>
-                3.- Actualización de información
-            </td>
-            <td>
-                <ul>
-                    <li>Responsable de <i>To do list</i> actualiza <i>To do list</i></li>
-                    <li>Revisar <a href="#">riesgos</a></li>
-                </ul>
-            </td>
-            <td>
-                Vacío
-            </td>
-        </tr>
-        <tr>
-            <td>
-                4.- Cierre de junta
-            </td>
-            <td>
-                <ul>
-                    <li>Conclusión de la junta</li>
-                    <li>Retroalimentación del equipo</li>
-                    <li>Terminar registro de la minuta</li>
-                    <li>Parar cronómetro de la minuta</li>
-                </ul>
-            </td>
-            <td>
-                M.A
             </td>
         </tr>
     </tbody>
