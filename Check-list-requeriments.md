@@ -17,63 +17,8 @@ Criterios de aceptación de requerimientos
             <td>
              
             </td>
-            <td>
-                <ul>
-                    <li>Asignar responsable de minuta</li>
-                    <li>Asignar responsable de (no entendí que decía la foto)</li>
-                    <li>Iniciar cronómetro y minuta</li>
-                </ul>
-            </td>
+        
         </tr>
-        <tr>
-            <td>
-               d
-            </td>
-            <td>
-                <ul>
-                    <li>
-                        Cada miembro expone al equipo los puntos: 
-                        <ul>
-                             <li>
-                                  ¿Qué hice ayer?
-                             </li>
-                             <li>
-                                  ¿Qué voy a hacer hoy?
-                             </li>
-                             <li>
-                                  ¿Hay algo qué me está costando?
-                             </li>
-                        </ul>
-                    </li>
-                    <li>Responsable <i>To do list</i> anota los puntos importantes de cada miembro después de que hable</li>
-                    <li>Verificar que estemos dentro del tiempo después de que hable cada miembro</li>
-                </ul>
-            </td>
-        </tr>
-        <tr>
-            <td>
-               d
-            </td>
-            <td>
-                <ul>
-                    <li>Responsable de <i>To do list</i> actualiza <i>To do list</i></li>
-                    <li>Revisar <a href="#">riesgos</a></li>
-                </ul>
-            </td>
-        </tr>
-        <tr>
-            <td>
-               d
-            </td>
-            <td>
-                <ul>
-                    <li>Conclusión de la junta</li>
-                    <li>Retroalimentación del equipo</li>
-                    <li>Terminar registro de la minuta</li>
-                    <li>Parar cronómetro de la minuta</li>
-                </ul>
-            </td>
-     
-        </tr>
+        
     </tbody>
 </table>
