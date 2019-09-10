@@ -33,7 +33,7 @@
                 </ul>
             </td>
             <td>
-                sp1.1
+                REQM sp1.1
             </td>
         </tr>
         <tr>
@@ -46,7 +46,7 @@
                 </ul>
             </td>
             <td>
-                sp1.1
+                REQM sp1.1
             </td>
         </tr>
         <tr>
@@ -60,7 +60,7 @@
                 </ul>
             </td>
             <td>
-                sp 1.4, 
+                REQM sp 1.4
             </td>
         </tr>
     </tbody>
