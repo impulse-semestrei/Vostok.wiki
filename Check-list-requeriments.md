@@ -25,7 +25,49 @@ Criterios de aceptación de requerimientos
             <td>
              <span></span>
             </td>
+            <td>
+             Tenga el rol, lo que quiere y para qué
+            </td>
         </tr>
-        
+        <tr>
+            <td>
+             <span></span>
+            </td>
+            <td>
+             Redacción clara y concisa 
+            </td>
+        </tr>
+        <tr>
+            <td>
+             <span></span>
+            </td>
+            <td>
+             Ortografía correcta
+            </td>
+        </tr>
+        <tr>
+            <td>
+             <span></span>
+            </td>
+            <td>
+             Alcanzable
+            </td>
+        </tr>
+         <tr>
+            <td>
+             <span></span>
+            </td>
+            <td>
+             Testeable
+            </td>
+        </tr>
+         <tr>
+            <td>
+             <span></span>
+            </td>
+            <td>
+             Trazable
+            </td>
+        </tr>
     </tbody>
 </table>
