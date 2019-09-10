@@ -3,7 +3,7 @@
 * Analizar y manejar riesgos.
 * Priorizar riesgo.
 * Documentar riesgo.
-* Tener un plan de mtigación y contingencia en caso de que el riesgo ocurra.
+* Tener un plan de mitigación y contingencia en caso de que el riesgo ocurra.
 
 # Criterios de entrada
 * El riesgo debe impactar directamente o indirectamente la trayectoria de los objetivos del proyecto.
