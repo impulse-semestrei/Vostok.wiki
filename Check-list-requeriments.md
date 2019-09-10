@@ -1,25 +1,14 @@
-# Propósito
-* Todos los presentes (aquí ya no entendí que seguía en la foto por la luz)
-
-# Criterios de entrada
-* T.M que no tengan alguna emergencia deben estar puntuales y presentes de alguna forma
-* _To do list_ actualizado
-* _TimeLogs_ y _Burndown Chart_ actualizados y revisados
-* Todos deben de tener preparado lo que van a decir
-* Tener material disponible para consulta y actualización de documentos
+Criterios de aceptación de requerimientos
 
 # Tabla de especificación
 <table>
     <thead>
         <tr>
             <td>
-                <h3>Fase</h3>
+                <h3>Check</h3>
             </td>
             <td>
-                <h3>Pasos</h3>
-            </td>
-            <td>
-                <h3>P.A</h3>
+                <h3>Requisito</h3>
             </td>
         </tr>
     </thead>
