@@ -1,19 +1,6 @@
 
 # Tabla de especificación
 <table>
-    <thead>
-        <tr>
-            <td>
-                <h3>Fase</h3>
-            </td>
-            <td>
-                <h3>Pasos</h3>
-            </td>
-            <td>
-                <h3>P.A</h3>
-            </td>
-        </tr>
-    </thead>
     <tbody>
         <tr>
             <td>
@@ -90,8 +77,3 @@
         </tr>
     </tbody>
 </table>
-
-# Resultado
-* Plan de trabajo actualizado
-* Minuta actualizada
-* _To do list_ actualizada
