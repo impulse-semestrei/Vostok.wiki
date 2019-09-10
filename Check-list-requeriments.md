@@ -8,7 +8,7 @@
                   <ul>
                       <input type="checkbox" name="vehicle" value="Bike"> I have a bike<br>
                       <input type="checkbox" name="vehicle" value="Bike"> I have a bike<br>
-                      <input type="checkbox" name="vehicle" value="Bike"> I have a bike<br>
+                      
                 </ul>
             </form>
             
@@ -16,3 +16,4 @@
         </tr>
     </tbody>
 </table>
+<input type="checkbox" name="vehicle" value="Bike"> I have a bike<br>
