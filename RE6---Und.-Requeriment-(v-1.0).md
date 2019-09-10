@@ -56,6 +56,9 @@
             <td>
                 <ul>
                     <li>Determinar si es o no user story en base a caracteristicas(link).</li>
+ <li>Mapear user story a necesidad</li>
+
+
                 </ul>
             </td>
             <td>
