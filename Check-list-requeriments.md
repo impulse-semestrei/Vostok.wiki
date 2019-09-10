@@ -17,6 +17,9 @@ Criterios de aceptación de requerimientos
             <td>
              <span></span>
             </td>
+            <td>
+             Letra entendible
+            </td>
         </tr>
         <tr>
             <td>
