@@ -35,6 +35,7 @@
                     <li>Identificar fuente del riesgo (externa e interna).</li>
                     <li>Identificar categoría a la que pertenece el riesgo <a href= "https://docs.google.com/document/d/1HaAz3fCDw8xfRqnoUkVhq6Os4gfSaw-bbjfl417wulI/edit?usp=sharing">(revisar lista de categorías).</a></li>
                     <li>Identificar condiciones en las que ocurrirá riesgo.</li>
+<li><a href="https://docs.google.com/spreadsheets/d/1i5rMkLEySD3-OFKve6Gk_wSWicV6smhaZyxvSQiHhKc/edit?usp=sharing">Registar en plantilla.</a></li>
                 </ul>
             </td>
             <td>
@@ -54,6 +55,7 @@
                <ul>
                     <li>Analizar probabilidad de que ocurra el riesgo.</li>
                     <li>Analizar el impacto del riesgo (Recurso recomendado FMA).</li>
+<li><a href="https://docs.google.com/spreadsheets/d/1i5rMkLEySD3-OFKve6Gk_wSWicV6smhaZyxvSQiHhKc/edit?usp=sharing">Registar en plantilla.</a></li>
                 </ul>
             </td>
             <td>
@@ -72,7 +74,7 @@
                     <li>Determinar estrategias para la mitigación del riesgo.</li>
                     <li>Determinar plan de contigencia (si aplica).</li>
                     <li>Prioritizar riesgos.</li>
-                    <li><a href="https://docs.google.com/spreadsheets/d/1i5rMkLEySD3-OFKve6Gk_wSWicV6smhaZyxvSQiHhKc/edit?usp=sharing">Documentar en plantilla.</a></li>
+                    <li><a href="https://docs.google.com/spreadsheets/d/1i5rMkLEySD3-OFKve6Gk_wSWicV6smhaZyxvSQiHhKc/edit?usp=sharing">Registar en plantilla.</a></li>
                 </ul>
             </td>
             <td>
