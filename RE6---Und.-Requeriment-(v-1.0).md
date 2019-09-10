@@ -33,7 +33,7 @@
                 </ul>
             </td>
             <td>
-                Vacío
+                sp1.1
             </td>
         </tr>
         <tr>
@@ -42,11 +42,11 @@
             </td>
             <td>
                 <ul>
-                    <li>Revisar lista de criterios para definir user stories</li>
+                    <li>Revisar lista de criterios para definir user stories(link)</li>
                 </ul>
             </td>
             <td>
-                Vacío
+                sp1.1
             </td>
         </tr>
         <tr>
@@ -55,12 +55,12 @@
             </td>
             <td>
                 <ul>
-                    <li>Determinar si es o no requisito en base a AC.</li>
+                    <li>Determinar si es o no user story en base a caracteristicas(link).</li>
                     <li>Agregar user story y necesidad correspondiente a la tabla (mapeo)</li>
                 </ul>
             </td>
             <td>
-                Vacío
+                sp 1.4, 
             </td>
         </tr>
     </tbody>
