@@ -15,7 +15,7 @@ Criterios de aceptación de requerimientos
     <tbody>
         <tr>
             <td>
-                1.- Preparación de junta
+             
             </td>
             <td>
                 <ul>
@@ -27,7 +27,7 @@ Criterios de aceptación de requerimientos
         </tr>
         <tr>
             <td>
-                2.- Presentación
+               
             </td>
             <td>
                 <ul>
@@ -52,7 +52,7 @@ Criterios de aceptación de requerimientos
         </tr>
         <tr>
             <td>
-                3.- Actualización de información
+               
             </td>
             <td>
                 <ul>
@@ -63,7 +63,7 @@ Criterios de aceptación de requerimientos
         </tr>
         <tr>
             <td>
-                4.- Cierre de junta
+               
             </td>
             <td>
                 <ul>
