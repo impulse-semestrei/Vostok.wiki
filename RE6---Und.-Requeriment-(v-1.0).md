@@ -42,7 +42,7 @@
             </td>
             <td>
                 <ul>
-                    <li>Revisar lista de criterios para definir user stories(link)</li>
+                    <li>Revisar lista de criterios para definir user stories(https://github.com/impulse-semestrei/Rescate/wiki/Check-list-requeriments)</li>
                 </ul>
             </td>
             <td>
