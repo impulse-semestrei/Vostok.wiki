@@ -29,7 +29,7 @@
             </td>
             <td>
                 <ul>
-                    <li>Transformar la necesidad a requerimiento</li>
+                    <li>Transformar la necesidad a user story</li>
                 </ul>
             </td>
             <td>
@@ -42,7 +42,7 @@
             </td>
             <td>
                 <ul>
-                    <li>Revisar lista de criterios para definir requisito</li>
+                    <li>Revisar lista de criterios para definir user stories</li>
                 </ul>
             </td>
             <td>
@@ -56,7 +56,7 @@
             <td>
                 <ul>
                     <li>Determinar si es o no requisito en base a AC.</li>
-                    <li>Agregar requisito y necesidad correspondiente a la tabla (mapeo)</li>
+                    <li>Agregar user story y necesidad correspondiente a la tabla (mapeo)</li>
                 </ul>
             </td>
             <td>
@@ -67,4 +67,4 @@
 </table>
 
 # Resultado
- Lista de requisitos a aprobar actualizada.
+ Lista de user stories a aprobar actualizada.
