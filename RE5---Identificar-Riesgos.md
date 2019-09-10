@@ -63,7 +63,13 @@
             <td>
                <ul>
                     <li>Analizar probabilidad de que ocurra el riesgo.</li>
-                    <li>Analizar el impacto del riesgo (Recurso recomendado FMA).</li>
+                    <li>Analizar el impacto del riesgo. Este se mide del 1 al 3 donde:
+                    <ol>
+                    <li>1 menor impacto, podemos seguir trabajando a pesar de todo.</li>
+                    <li>2 medio impacto, no podríamos trabajar de la misma manera.</li>
+                    <li>3 alto impacto, no podríamos trabajar totalmente o casi por completo.</li>
+                    </ol>
+                    </li>
 <li><a href="https://docs.google.com/spreadsheets/d/1i5rMkLEySD3-OFKve6Gk_wSWicV6smhaZyxvSQiHhKc/edit?usp=sharing">Registar en plan de riesgo.</a></li>
                 </ul>
             </td>
