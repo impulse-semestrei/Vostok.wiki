@@ -77,7 +77,7 @@
             <td>
                 <ul>
                     <li>Responsable de <i>To do list</i> actualiza <i>To do list</i></li>
-                    <li>Revisar <a href="#">riesgos</a></li>
+                    <li>Iniciar proceso de monitoreo de riesgos <a href="#">Click Aqui</a></li>
                 </ul>
             </td>
             <td>
