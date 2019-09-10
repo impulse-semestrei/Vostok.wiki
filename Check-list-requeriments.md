@@ -4,7 +4,7 @@
     <tbody>
         <tr>
             <td>
-              <form action="/action_page.php" method="get">
+              <form action="" method="get">
                   <ul>
                       <input type="checkbox" name="vehicle" value="Bike"> I have a bike<br>
                       <input type="checkbox" name="vehicle" value="Bike"> I have a bike<br>
