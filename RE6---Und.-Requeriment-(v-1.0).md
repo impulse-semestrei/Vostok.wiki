@@ -57,7 +57,7 @@
             <td>
                 <ul>
                     <li>Determinar si es o no user story en base a caracteristicas(link).</li>
-                    https://github.com/impulse-semestrei/Rescate/wiki/Check-list-requeriments
+                    
                 </ul>
             </td>
             <td>
