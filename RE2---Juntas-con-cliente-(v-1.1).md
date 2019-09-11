@@ -72,7 +72,7 @@
                 </ul>
             </td>
             <td>
-             b
+             Vacío
             </td>
         </tr>
         <tr>
@@ -88,7 +88,7 @@
                 </ul>
             </td>
             <td>
-             b
+             Vacío
             </td>
         </tr>
         <tr>
