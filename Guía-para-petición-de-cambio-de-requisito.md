@@ -1,5 +1,3 @@
-La petición de cambio de requisito contiene los siguientes elementos:
-
 <table>
     <tr>
         <td> Identificador del cambio a realizar </td>
@@ -15,7 +13,7 @@ La petición de cambio de requisito contiene los siguientes elementos:
         </td>
     </tr>
     <tr>
-        <td> Razón del cambio </td>
+        <td colspan="2"> Razón del cambio </td>
     </tr>
     <tr>
         <td> ¿Por qué satisface la misma necesidad que el requisito anterior de mejor manera? </td>
