@@ -35,9 +35,9 @@
             </td>
             <td>
                 <ul>
-                    <li>Exponer un cambio de requerimiento.</li>
+                    <li>Exponer el cambio de User Story.</li>
                     <li>Exponer razón de cambio</li>
-                    <li>Exponer necesidad correspondiente</li>
+                    <li>Exponer cómo se resuelve la necesidad correspondiente</li>
                 </ul>
             </td>
             <td>
@@ -78,7 +78,7 @@
 </table>
 
 #Resultado
-* Lista de requisitos actualizado
+* Lista de User Stories actualizado
 * Plan de trabajo actualizado
 * Work item list actualizada
 * Bitácora actualizada
