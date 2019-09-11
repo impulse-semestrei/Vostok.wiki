@@ -75,7 +75,6 @@
                               <li>Ejecutar proceso de planeación con la US</li>
                          </ul>
                     </li>
-                    
                 </ul>
             </td>
             <td>
