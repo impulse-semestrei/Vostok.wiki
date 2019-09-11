@@ -79,7 +79,9 @@
              2.- Priorizaci{on de requisitos
             </td>
             <td>
-                s
+                <ul>
+                      <li>a</li>
+                </ul>
             </td>
             <td>
              b
