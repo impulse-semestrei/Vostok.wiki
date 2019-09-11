@@ -60,20 +60,6 @@
                 Vacío
             </td>
         </tr>
-       <tr>
-            <td>
-                3.- Recopilación de información
-            </td>
-            <td>
-                <ul>
-                    <li>Aclarar dudas</li>
-                    <li>Solicitar información y material necesario para el desarrollo del siguiente avance</li>
-                </ul>
-            </td>
-            <td>
-                Vacío
-            </td>
-        </tr>
          <tr>
             <td>
              2.- aprobacion de requisitos
