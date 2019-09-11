@@ -50,7 +50,7 @@
             </td>
             <td>
                 <ul>
-                    <li>Analizar eficacia del cambio considerando la necesidad que lo origina</li>
+                    <li>Analizar en equipo la eficacia del cambio considerando la necesidad que lo origina</li>
                     <li>Evaluar impacto del cambio en el proyecto</li>
                 </ul>
             </td>
@@ -79,7 +79,6 @@
 
 #Resultado
 * Lista de User Stories actualizado
-* Plan de trabajo actualizado
-* Work item list actualizada
+* Work item stack actualizada
 * Bitácora actualizada
 * Matriz de trazabilidad
