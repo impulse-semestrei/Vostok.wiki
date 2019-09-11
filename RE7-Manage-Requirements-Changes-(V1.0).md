@@ -68,16 +68,18 @@
                     <li>
                          Si es aceptado:
                          <ul>
-                              <li>hola</li>
+                              <li>Actualizar el nombre del requisito en la traceability matrix</li>
+                              <li>Borrar tasks del requisito de la traceability matrix</li> 
+                              <li>Eliminar US de la lista de US</li>
+                              <li>Eliminar US del Work Item Stack</li> 
+                              <li>Ejecutar proceso de planeación con la US</li>
                          </ul>
                     </li>
-                    <li> traceability matrix</li>
-                    <li>Actualizar plan de trabajo (checar guía)</li> 
-                    <li>Actualizar Bitácora</li>
+                    
                 </ul>
             </td>
             <td>
-                Vacío
+                CM SP1.2
             </td>
         </tr>
     </tbody>
