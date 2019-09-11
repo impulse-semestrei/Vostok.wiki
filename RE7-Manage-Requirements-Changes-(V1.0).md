@@ -65,7 +65,13 @@
             <td>
                 <ul>
                     <li>Aceptar o rechazar cambio</li>
-                    <li>Analizar traceability matrix</li>
+                    <li>
+                         Si es aceptado:
+                         <ul>
+                              <li>hola</li>
+                         </ul>
+                    </li>
+                    <li> traceability matrix</li>
                     <li>Actualizar plan de trabajo (checar guía)</li> 
                     <li>Actualizar Bitácora</li>
                 </ul>
