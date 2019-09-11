@@ -40,7 +40,7 @@
                 </ul>
             </td>
             <td>
-                M.A
+                M.A 1.2 
             </td>
         </tr>
         <tr>
@@ -63,12 +63,11 @@
                              </li>
                         </ul>
                     </li>
-                    <li>Responsable <i>To do list</i> anota los puntos importantes de cada miembro después de que hable</li>
                     <li>Verificar que estemos dentro del tiempo después de que hable cada miembro</li>
                 </ul>
             </td>
             <td>
-                Vacío
+                MA 2.4 1.3
             </td>
         </tr>
         <tr>
@@ -82,7 +81,7 @@
                 </ul>
             </td>
             <td>
-                Vacío
+                PMC 1.3 PP 2.2 3.3
             </td>
         </tr>
         <tr>
@@ -98,7 +97,7 @@
                 </ul>
             </td>
             <td>
-                M.A
+                M.A 1.2
             </td>
         </tr>
     </tbody>
