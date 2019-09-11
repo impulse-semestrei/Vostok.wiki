@@ -75,9 +75,9 @@
                 Vacío
             </td>
         </tr>
-        <tr>
+<tr>
             <td>
-                2.- Priorizaci{on de requisitos
+                2.- Priorizacion de requisitos
             </td>
             <td>
                 <ul>
