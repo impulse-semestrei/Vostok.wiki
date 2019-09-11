@@ -5,7 +5,7 @@
 
 # Criterios de entrada
 * Documento de requisitos actual
-* Petición de cambio de requerimientos (link a guía)
+* Petición de cambio de requerimientos <a href="https://github.com/impulse-semestrei/Rescate/wiki/Gu%C3%ADa-para-petici%C3%B3n-de-cambio-de-requisito">(link a guía)</a>
 * Mayoría del equipo presente
 * Work item list actual
 * Plan de trabajo actual
