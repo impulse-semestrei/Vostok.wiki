@@ -75,8 +75,10 @@
                 Vacío
             </td>
         </tr>
-<tr>
-            vaico
+         <tr>
+            <td>a</td>
+            <td>b</td>
+            <td>c</td>
         </tr>
         <tr>
             <td>
