@@ -77,6 +77,27 @@
         </tr>
         <tr>
             <td>
+                2.- Priorizaci{on de requisitos
+            </td>
+            <td>
+                <ul>
+                
+                    <li>Mostrar listado de requisitos </li>
+                    <li>Registrar retroalimentación en <a href="#">formato de retroalimentación</a></li>
+                    <li>agregar requisitos aprobados a la lista de requistitos aprobados </li>
+                    <li>Para requisitos aprobados, priorizar requisitos con el cliente actualizando el backlog en el 
+                       proceso</li>
+                    <li>tomar un requisito, asignarle una prioridad relativa a lo que ya est{a en el backlog, poner el 
+                      requisito en el backlog, ajustar prioridades </li>
+                    <li>Revisar el backlog ya priorizado con los requisitos nuevos con el cliente</li> 
+                </ul>
+            </td>
+            <td>
+                Vacío
+            </td>
+        </tr>
+        <tr>
+            <td>
                 4.- Cierre
             </td>
             <td>
