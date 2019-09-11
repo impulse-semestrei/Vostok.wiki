@@ -76,7 +76,7 @@
         </tr>
          <tr>
             <td>
-             2.- Priorizaci{on de requisitos
+             2.- aprobacion de requisitos
             </td>
             <td>
                 <ul>
