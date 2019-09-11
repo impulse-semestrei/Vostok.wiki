@@ -83,10 +83,6 @@
                       <li>mostrar requisitos a aprobar</li>
                       <li>anotar retroalimentacion de requisitos a aprobar</li>
                       <li>elaborar lista de requisitos aprobados</li>
-                      <li>tomar un requisito aprobado</li>
-                      <li>establecer una prioridad para el requisito con base en las prioridades de los requisitos que ya est{an en el backlog</li>
-                      <li>colocar el requisito en el backlog</li>
-                      <li>ajustar las prioridades de los requisitos debajo del requisito que acaba de anadirse</li>
                 </ul>
             </td>
             <td>
@@ -98,11 +94,8 @@
              2.- Priorizaci{on de requisitos
             </td>
             <td>
+                Por cada requisito aprobado:
                 <ul>
-                      <li>mostrar requisitos a aprobar</li>
-                      <li>anotar retroalimentacion de requisitos a aprobar</li>
-                      <li>elaborar lista de requisitos aprobados</li>
-                      <li>tomar un requisito aprobado</li>
                       <li>establecer una prioridad para el requisito con base en las prioridades de los requisitos que ya est{an en el backlog</li>
                       <li>colocar el requisito en el backlog</li>
                       <li>ajustar las prioridades de los requisitos debajo del requisito que acaba de anadirse</li>
