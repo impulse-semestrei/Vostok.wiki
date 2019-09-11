@@ -76,9 +76,15 @@
             </td>
         </tr>
          <tr>
-            <td>a</td>
-            <td>b</td>
-            <td>c</td>
+            <td>
+             2.- Priorizaci{on de requisitos
+            </td>
+            <td>
+                a
+            </td>
+            <td>
+             b
+            </td>
         </tr>
         <tr>
             <td>
