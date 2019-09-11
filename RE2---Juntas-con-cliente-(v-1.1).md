@@ -75,7 +75,6 @@
                 Vacío
             </td>
         </tr>
-
         <tr>
             <td>
                 4.- Cierre
