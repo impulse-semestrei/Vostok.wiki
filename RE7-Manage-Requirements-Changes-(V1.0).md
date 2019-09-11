@@ -78,7 +78,10 @@
                 </ul>
             </td>
             <td>
-                CM SP1.2
+                <ul>
+                    <li> CM SP 1.2 </li>
+                    <li> CM SP 2.1 </li>
+                </ul>
             </td>
         </tr>
     </tbody>
