@@ -24,7 +24,7 @@
                 <h3>Pasos</h3>
             </td>
             <td>
-                <h3>P.A</h3>
+                <h3>Process Area</h3>
             </td>
         </tr>
     </thead>
