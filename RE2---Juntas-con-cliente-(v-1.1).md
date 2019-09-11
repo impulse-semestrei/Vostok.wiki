@@ -50,11 +50,7 @@
             </td>
             <td>
                 <ul>
-                    <li>Mostrar porcentaje de progreso</li>
-                    <li>Mostrar avances </li>
-                     <li>Escribir retroalimentación en el formato de retroalimentación para la junta </li>
-                    <li>Si existe algún cambio de necesidades registrarlo en el listado de <a href="#">correcciones y 
-                     adiciones</a></li>
+                    
                 </ul>
             </td>
             <td>
