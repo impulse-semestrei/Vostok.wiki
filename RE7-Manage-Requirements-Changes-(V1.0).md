@@ -77,7 +77,7 @@
     </tbody>
 </table>
 
-#Resultado
+# Resultado
 * Lista de User Stories actualizado
 * Work item stack actualizada
 * Bitácora actualizada
