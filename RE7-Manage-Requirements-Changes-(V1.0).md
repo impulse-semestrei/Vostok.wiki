@@ -70,7 +70,7 @@
                          <ul>
                               <li>Actualizar el nombre del requisito en la traceability matrix</li>
                               <li>Borrar tasks del requisito de la traceability matrix</li> 
-                              <li>Eliminar US de la lista de US</li>
+                              <li>Eliminar US de la lista de US <a href="#">(seguir proceso de CMS)</a></li>
                               <li>Eliminar US del Work Item Stack</li> 
                               <li>Ejecutar proceso de planeación con la US</li>
                          </ul>
