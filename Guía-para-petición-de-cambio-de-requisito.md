@@ -1,6 +1,7 @@
+La petición de cambio debe contener:
 <table>
     <tr>
-        <td> Identificador del cambio a realizar </td>
+        <td> 1- Identificador del cambio a realizar </td>
         <td>
             Características:
             <ul>
@@ -13,9 +14,9 @@
         </td>
     </tr>
     <tr>
-        <td colspan="2"> Razón del cambio </td>
+        <td colspan="2"> 2- Razón del cambio </td>
     </tr>
     <tr>
-        <td> ¿Por qué satisface la misma necesidad que el requisito anterior de mejor manera? </td>
+        <td colspan="2"> 3- ¿Por qué satisface la misma necesidad que el requisito anterior de mejor manera? </td>
     </tr>
 </table>
