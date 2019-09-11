@@ -54,6 +54,22 @@
                     <li>Mostrar avances </li>
                      <li>Escribir retroalimentación en el formato de retroalimentación para la junta </li>
                     <li>Si existe algún cambio de necesidades registrarlo en el listado de <a href="#">correcciones y adiciones</a></li>
+                   
+                </ul>
+            </td>
+            <td>
+                Vacío
+            </td>
+        </tr>
+
+
+<tr>
+            <td>
+                2.- Priorizaci{on de requisitos
+            </td>
+            <td>
+                <ul>
+                
                     <li>Mostrar listado de requisitos </li>
                     <li>Registrar retroalimentación en <a href="#">formato de retroalimentación</a></li>
                     <li>agregar requisitos aprobados a la lista de requistitos aprobados </li>
@@ -66,6 +82,8 @@
                 Vacío
             </td>
         </tr>
+
+
         <tr>
             <td>
                 3.- Recopilación de información
@@ -80,6 +98,7 @@
                 Vacío
             </td>
         </tr>
+
         <tr>
             <td>
                 4.- Cierre
