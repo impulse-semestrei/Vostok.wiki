@@ -27,7 +27,7 @@
     <tbody>
         <tr>
             <td> 1.- Obtener versión más reciente del plan de riesgos </td>
-            <td> Segui0r <a href="https://github.com/impulse-semestrei/Rescate/wiki/RE7---Edici%C3%B3n-De-Elementos-De-Configuraci%C3%B3n-(V1.0)">proceso de cambios a Elementos de Configuración</a> </td>
+            <td> Seguir <a href="https://github.com/impulse-semestrei/Rescate/wiki/RE7---Edici%C3%B3n-De-Elementos-De-Configuraci%C3%B3n-(V1.0)">proceso de cambios a Elementos de Configuración</a> </td>
             <td> CM SG 2 </td>
         </tr>
         <tr>
