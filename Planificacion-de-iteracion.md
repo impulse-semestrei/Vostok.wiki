@@ -34,7 +34,7 @@ Evitar imprevistos en el proyecto
                 </ul>
             </td>
             <td>
-                REQM sp1.1
+                
             </td>
         </tr>
         <tr>
@@ -50,7 +50,7 @@ Evitar imprevistos en el proyecto
                 </ul>
             </td>
             <td>
-                REQM sp1.1
+                CMS62
             </td>
         </tr>
         <tr>
@@ -64,7 +64,7 @@ Evitar imprevistos en el proyecto
                 </ul>
             </td>
             <td>
-                REQM sp 1.4
+                
             </td>
         </tr>
     </tbody>
