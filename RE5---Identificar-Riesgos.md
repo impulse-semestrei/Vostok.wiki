@@ -26,8 +26,13 @@
     </thead>
     <tbody>
         <tr>
+            <td> 1.- Obtener versión más reciente del plan de riesgos </td>
+            <td> Segui0r <a href="https://github.com/impulse-semestrei/Rescate/wiki/RE7---Edici%C3%B3n-De-Elementos-De-Configuraci%C3%B3n-(V1.0)">proceso de cambios a Elementos de Configuración</a> </td>
+            <td> CM SG 2 </td>
+        </tr>
+        <tr>
             <td>
-                1.-Identificación
+                2.-Identificación
             </td>
             <td>
                 <ul>
@@ -58,19 +63,19 @@
         </tr>
         <tr>
             <td>
-                2.- Análisis
+                3.- Análisis
             </td>
             <td>
                <ul>
                     <li>Analizar probabilidad de que ocurra el riesgo.</li>
                     <li>Analizar el impacto del riesgo. Este se mide del 1 al 3 donde:
                     <ol>
-                    <li>1 menor impacto, podemos seguir trabajando a pesar de todo.</li>
-                    <li>2 medio impacto, no podríamos trabajar de la misma manera.</li>
-                    <li>3 alto impacto, no podríamos trabajar totalmente o casi por completo.</li>
+                        <li>1 menor impacto, podemos seguir trabajando a pesar de todo.</li>
+                        <li>2 medio impacto, no podríamos trabajar de la misma manera.</li>
+                        <li>3 alto impacto, no podríamos trabajar totalmente o casi por completo.</li>
                     </ol>
                     </li>
-<li><a href="https://docs.google.com/spreadsheets/d/1i5rMkLEySD3-OFKve6Gk_wSWicV6smhaZyxvSQiHhKc/edit?usp=sharing">Registar en plan de riesgo.</a></li>
+                    <li><a href="https://docs.google.com/spreadsheets/d/1i5rMkLEySD3-OFKve6Gk_wSWicV6smhaZyxvSQiHhKc/edit?usp=sharing">Registar en plan de riesgo.</a></li>
                 </ul>
             </td>
             <td>
@@ -80,9 +85,9 @@
                 </ul>
             </td>
         </tr>
-<tr>
+        <tr>
             <td>
-                3.- Estrategia
+                4.- Estrategia
             </td>
             <td>
                 <ul>
