@@ -34,7 +34,7 @@ Evitar imprevistos en el proyecto
                 </ul>
             </td>
             <td>
-                
+                <span></span>
             </td>
         </tr>
         <tr>
@@ -64,7 +64,7 @@ Evitar imprevistos en el proyecto
                 </ul>
             </td>
             <td>
-                
+               <span></span>
             </td>
         </tr>
     </tbody>
