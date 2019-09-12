@@ -44,9 +44,9 @@ Evitar imprevistos en el proyecto
             <td>
                 <ul>
                     <li>Modelas una solución potencial</li>
-                    <li></li>
-                    <li></li>
-                    <li></li>
+                    <li>Actualizar estimación con el proceso definido</li>
+                    <li>Documentar estimación del planning project</li>
+                    <li>Si es posible realizar un item nuevo, regresara fase de selección</li>
                 </ul>
             </td>
             <td>
@@ -55,11 +55,12 @@ Evitar imprevistos en el proyecto
         </tr>
         <tr>
             <td>
-                3.- Aprobación
+                3.- Verificación
             </td>
             <td>
                 <ul>
-                    <li>Mapear user story a necesidad</li>
+                    <li>Analizar si se puede llevar acabo el plan</li>
+                    <li>Compromiso del equipo</li>
                 </ul>
             </td>
             <td>
