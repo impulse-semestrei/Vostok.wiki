@@ -1,11 +1,13 @@
 # Propósito
-* Tener iteracion exitosa
-*Realizar los items de trabajo adecuado para el éxito del proyecto
-Evitar imprevistos en el proyecto
+* Tener iteracion exitosa<br>
+*Realizar los items de trabajo adecuado para el éxito del proyecto<br>
+*Evitar imprevistos en el proyecto<br>
 *Tener avances significativos en el proyecto
 
 # Criterios de entrada
-* Todos los miembros deben de tener disponibilidad de estar en toda la junta(2 horas x semana de planificacion)
+* Todos los miembros deben de tener disponibilidad de estar en toda la junta(2 horas x semana de planificacion)<br>
+*Materiales presentes: Pizarron, plumones, post-it<br>
+*work item stack priorizada<br>
 
 # Tabla de especificación
 <table>
