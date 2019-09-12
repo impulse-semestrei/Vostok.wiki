@@ -1,11 +1,11 @@
 # Propósito
-* Establecer requerimientos que vayan apegados a las necesidades.
+* Tener iteracion exitosa
+*Realizar los items de trabajo adecuado para el éxito del proyecto
+Evitar imprevistos en el proyecto
+*Tener avances significativos en el proyecto
 
 # Criterios de entrada
-* Mayoría del equipo presente.
-* Haber tenido sesión con cliente.
-* Tener clara necesidad del cliente.
-* Entender completamente el BPD relacionado con la necesidad.
+* Todos los miembros deben de tener disponibilidad de estar en toda la junta(2 horas x semana de planificacion)
 
 # Tabla de especificación
 <table>
@@ -25,11 +25,12 @@
     <tbody>
         <tr>
             <td>
-                1.- Definir
+                1.- Seleccion
             </td>
             <td>
                 <ul>
-                    <li>Transformar la necesidad a user story</li>
+                    <li>Agarrar items de trabajo según la prioridad</li>
+                     <li>Obtener detalles del item</li>
                 </ul>
             </td>
             <td>
@@ -38,11 +39,14 @@
         </tr>
         <tr>
           <td>
-                2.- Argumentación
+                2.- Analisis
             </td>
             <td>
                 <ul>
-                    <li>Revisar <a href="https://github.com/impulse-semestrei/Rescate/wiki/Check-list-requeriments">lista de criterios</a> para definir user stories</li>
+                    <li>Modelas una solución potencial</li>
+                    <li></li>
+                    <li></li>
+                    <li></li>
                 </ul>
             </td>
             <td>
@@ -66,5 +70,5 @@
 </table>
 
 # Resultado
- Lista de user stories a aprobar actualizada.
-Tabla de mapeo de necesidades actualizada
+Work item stack actualizado
+Plan del proyecto actualizado
