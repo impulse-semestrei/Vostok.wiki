@@ -110,4 +110,4 @@
 </table>
 
 # Resultado
-* Plan de riesgos actualizado.
+* Plan de riesgos actualizado con sus planes correspondientes.
