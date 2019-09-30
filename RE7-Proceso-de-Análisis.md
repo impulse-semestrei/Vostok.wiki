@@ -29,6 +29,7 @@
             </td>
             <td>
                 <ul>
+                    <li>Llenar documento de tareas diarias.<a href= "https://docs.google.com/spreadsheets/d/1rWlbAj5fzmZHTxR93VE41dNnm6I5sa0-_P8jME8sHOY/edit">(guía)</a></li>
                     <li>Lluvia de modelos de análisis<a href= "https://docs.google.com/document/d/1DYuWRGrwwrE8kDSLC97sgDQJ-anWK3w72tnk2lmTI2g/edit">(guía)</a></li>
                     <li>Definir Criterios de aceptación <a href= "https://docs.google.com/document/d/1DYuWRGrwwrE8kDSLC97sgDQJ-anWK3w72tnk2lmTI2g/edit">(guía)</a></li>
                 </ul>
@@ -44,6 +45,7 @@
                 <ul>
                     <li>Verificar con Checklist fase entender solución <a href= "https://docs.google.com/document/d/1DYuWRGrwwrE8kDSLC97sgDQJ-anWK3w72tnk2lmTI2g/edit">(guía)</a></li>
                     <li>Validar con PO el análisis</li>
+<li>Llenar documento de tareas diarias.<a href= "https://docs.google.com/spreadsheets/d/1rWlbAj5fzmZHTxR93VE41dNnm6I5sa0-_P8jME8sHOY/edit">(guía)</a></li>
                 </ul>
             </td>
             <td>
