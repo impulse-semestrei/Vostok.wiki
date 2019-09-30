@@ -57,7 +57,7 @@
                                   Pasar a develop para hace pull y tener la última versión
                              </li>
                              <li>
-                                  Pasar a la rama creada Hacer el commit con el nombre de la tarea realizada
+                                  Pasar a la rama creada Hacer el commit con el nombre de la realizada
 
                              </li>
                              <li>
