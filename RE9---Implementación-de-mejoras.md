@@ -1,15 +1,16 @@
 # Propósito
-* Mantener un control de la implementación de nuevos tasks en el proyecto
-* Seguir el formato del proyecto para que pueda ser añadido y revidado de manera más eficiente.
-
+* Tener conocimiento del estado actual del equipo
+* Tener conocimiento de actividades realizadas / a realizar del equipo
+* Activar bajo emergencia un plan de contingencia de riesgos
 
 
 # Criterios de entrada
-* Documento de "Planes de implementación".
-* Algún otro miembro del equipo con el cual pueda revisar.
+* Todos los presentes deben de estar de pie
+* T.M que no tengan alguna emergencia deben estar puntuales y presentes de alguna forma
 * _Backlog_ actualizado
 * _TimeLogs_ y _Burndown Chart_ actualizados y revisados
-
+* Todos deben de tener preparado lo que van a decir
+* Tener material disponible para consulta y actualización de documentos
 
 # Tabla de especificación
 <table>
@@ -29,47 +30,40 @@
     <tbody>
         <tr>
             <td>
-                1.- Análisis de implementación.
+                1.- Preparación de junta
             </td>
             <td>
                 <ul>
-                    <li>Crear un registro en el documento "Planes de Implementación"</li>
-                    <li>Definir el equipo que estará ejecutando la implementanción</li>
-                    <li>Definir rango de fecha de la implementación</li>
-                    
+                    <li>Asignar responsable de minuta</li>
+                    <li>Asignar responsable de Backlog</li>
+                    <li>Iniciar cronómetro y minuta</li>
                 </ul>
             </td>
             <td>
-                PPQA
+                M.A 1.2 
             </td>
         </tr>
         <tr>
             <td>
-                2.- Dar Formato
+                2.- Presentación
             </td>
             <td>
                 <ul>
                     <li>
-                        Crea la rama con el siguiente formato "usx_task"
-                        
+                        Cada miembro expone al equipo los puntos: 
                         <ul>
                              <li>
-                                  Pasar a develop para hace pull y tener la última versión
+                                  ¿Qué hice ayer?
                              </li>
                              <li>
-                                  Pasar a la rama creada Hacer el commit con el nombre de la realizada
-
+                                  ¿Qué voy a hacer hoy?
                              </li>
                              <li>
-                                  Hacer push.
+                                  ¿Hay algo qué me está costando?
                              </li>
-                             <li>
-                              Hacer merge con develop
-                             </li >
-                            
                         </ul>
                     </li>
-
+                    <li>Verificar que estemos dentro del tiempo después de que hable cada miembro</li>
                 </ul>
             </td>
             <td>
@@ -78,24 +72,38 @@
         </tr>
         <tr>
             <td>
-                3.- Validación.
+                3.- Actualización de información
             </td>
             <td>
                 <ul>
-                    <li>Al terminar el plazo, evaluar si la implementación es efectiva de acuerdo</li>
-                    <li>Registrar en las notas la razón por la que es rechazada, si aplica.</li>
+                    <li>Responsable de <i>Backlog</i> actualiza <i>Backlog</i></li>
+                    <li>Iniciar proceso de <a href="#">monitoreo de riesgos</a></li>
                 </ul>
             </td>
             <td>
-              -
+                PMC 1.3 PP 2.2 3.3
             </td>
         </tr>
-    
+        <tr>
+            <td>
+                4.- Cierre de junta
+            </td>
+            <td>
+                <ul>
+                    <li>Conclusión de la junta</li>
+                    <li>Retroalimentación del equipo</li>
+                    <li>Terminar registro de la minuta</li>
+                    <li>Parar cronómetro de la minuta</li>
+                </ul>
+            </td>
+            <td>
+                M.A 1.2 2.4
+            </td>
+        </tr>
     </tbody>
-
 </table>
 
 # Resultado
-*Cambio a las prácticas del departamento
-*El proceso se lleva a CCB
-
+* Plan de trabajo actualizado
+* Minuta actualizada
+* _Backlog_ actualizada
