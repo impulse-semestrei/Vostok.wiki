@@ -37,6 +37,7 @@
                 </ul>
             </td>
             <td> 
+               MA 1.3
             </td>
         </tr>
 <tr>
@@ -50,6 +51,7 @@
                 </ul>
             </td>
             <td>
+               PPQA 2.1
             </td>
         </tr>
 <tr>
@@ -63,6 +65,7 @@
                 </ul>
             </td>
             <td>
+               PPQA 2.1
             </td>
         </tr>
 <tr>
