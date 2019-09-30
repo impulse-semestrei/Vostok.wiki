@@ -41,7 +41,6 @@
                 1.- Validación y Verificación
             </td>
             <td>
-                Contenido de criterios de paso
                 <ul>
                     <li>Verificar con Checklist fase entender solución (guía)</li>
                     <li>Validar con PO el análisis</li>
