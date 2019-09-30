@@ -39,7 +39,7 @@
                 </ul>
             </td>
             <td>
-                M.A 1.2 
+                -
             </td>
         </tr>
         <tr>
@@ -50,6 +50,7 @@
                 <ul>
                     <li>
                         Crea la rama con el siguiente formato "usx_task"
+                        
                         <ul>
                              <li>
                                   Pasar a develop para hace pull y tener la última versión
@@ -61,9 +62,10 @@
                              <li>
                                   Hacer push.
                              </li>
+                             <li>
                               Hacer merge con develop
-                             <li >
-                            </li>
+                             </li >
+                            
                         </ul>
                     </li>
 
@@ -87,10 +89,12 @@
               -
             </td>
         </tr>
-   
+    
     </tbody>
+
 </table>
 
 # Resultado
 *Cambio a las prácticas del departamento
 *El proceso se lleva a CCB
+
