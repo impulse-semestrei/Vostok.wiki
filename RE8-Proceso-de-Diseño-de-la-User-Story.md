@@ -31,6 +31,7 @@
             </td>
             <td>
                 <ul>
+                    <li>Llenar documento de tareas diarias.<a href= "https://docs.google.com/spreadsheets/d/1rWlbAj5fzmZHTxR93VE41dNnm6I5sa0-_P8jME8sHOY/edit">(guía)</a></li>
                     <li>LLuvia de modelos de diseño <a href= "https://docs.google.com/document/d/1y29bRsTKUdlWsl0ceHXAQv9JQHiJIni1vKaJeyJheUk/edit">(guía)</a></li>
                     <li>Agregar datos al MER (si aplica)<a href= "https://docs.google.com/document/d/1y29bRsTKUdlWsl0ceHXAQv9JQHiJIni1vKaJeyJheUk/edit">(guía)</a></li>
                     <li>Registrar en el log de cambios del MER (si aplica)<a href= "https://docs.google.com/document/d/1y29bRsTKUdlWsl0ceHXAQv9JQHiJIni1vKaJeyJheUk/edit">(guía)</a></li>
@@ -75,6 +76,7 @@
             <td>
                 <ul>
                     <li>Diseñar Casos de prueba(guía)</li>
+                    <li>Llenar documento de tareas diarias.<a href= "https://docs.google.com/spreadsheets/d/1rWlbAj5fzmZHTxR93VE41dNnm6I5sa0-_P8jME8sHOY/edit">(guía)</a></li>
                 </ul>
             </td>
             <td>
