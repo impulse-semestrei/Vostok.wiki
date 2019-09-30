@@ -29,8 +29,8 @@
             </td>
             <td>
                 <ul>
-                    <li>Lluvia de modelos de diseño (guía)</li>
-                    <li>Definir Criterios de aceptación (guía)</li>
+                    <li>Lluvia de modelos de diseño <a href= "https://docs.google.com/document/d/1DYuWRGrwwrE8kDSLC97sgDQJ-anWK3w72tnk2lmTI2g/edit">(guía)</a></li>
+                    <li>Definir Criterios de aceptación <a href= "https://docs.google.com/document/d/1DYuWRGrwwrE8kDSLC97sgDQJ-anWK3w72tnk2lmTI2g/edit">(guía)</a></li>
                 </ul>
             </td>
             <td> 
@@ -42,7 +42,7 @@
             </td>
             <td>
                 <ul>
-                    <li>Verificar con Checklist fase entender solución (guía)</li>
+                    <li>Verificar con Checklist fase entender solución <a href= "https://docs.google.com/document/d/1DYuWRGrwwrE8kDSLC97sgDQJ-anWK3w72tnk2lmTI2g/edit">(guía)</a></li>
                     <li>Validar con PO el análisis</li>
                 </ul>
             </td>
