@@ -34,7 +34,8 @@
             <td>
                 <ul>
                     <li>Crear un registro en el documento "Planes de Implementación"</li>
-                    <li>Definir el equipo que estará ejecutando la implementanción y el rango de fecha</li>
+                    <li>Definir el equipo que estará ejecutando la implementanción</li>
+                    <li>Definir rango de fecha de la implementación</li>
                     
                 </ul>
             </td>
