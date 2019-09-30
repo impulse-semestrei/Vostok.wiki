@@ -31,9 +31,9 @@
             </td>
             <td>
                 <ul>
-                    <li>LLuvia de modelos de diseño (guía)</li>
-                    <li>Agregar datos al MER (si aplica)(guía)</li>
-                    <li>Registrar en el log de cambios del MER (si aplica)(guía)</li>
+                    <li>LLuvia de modelos de diseño <a href= "https://docs.google.com/document/d/1y29bRsTKUdlWsl0ceHXAQv9JQHiJIni1vKaJeyJheUk/edit">(guía)</a></li>
+                    <li>Agregar datos al MER (si aplica)<a href= "https://docs.google.com/document/d/1y29bRsTKUdlWsl0ceHXAQv9JQHiJIni1vKaJeyJheUk/edit">(guía)</a></li>
+                    <li>Registrar en el log de cambios del MER (si aplica)<a href= "https://docs.google.com/document/d/1y29bRsTKUdlWsl0ceHXAQv9JQHiJIni1vKaJeyJheUk/edit">(guía)</a></li>
                 </ul>
             </td>
             <td> 
@@ -45,7 +45,7 @@
             </td>
             <td>
                 <ul>
-                    <li>Verificar con Checklist fase de exploración(guía)</li>
+                    <li>Verificar con Checklist fase de exploración <a href= "https://docs.google.com/document/d/1AthaUjPQu0iRO469c4tb9mDwQNuRe3_EmILCAPdBITg/edit">(guía)</a></li>
                     <li>Validar con PO el diseño</li>
                 </ul>
             </td>
@@ -58,8 +58,8 @@
             </td>
             <td>
                 <ul>
-                    <li>Hacer Mockups(guía)</li>
-                    <li>Verificar último punto de la checklist (guía)</li>
+                    <li>Hacer Mockups<a href= "https://docs.google.com/document/d/1y29bRsTKUdlWsl0ceHXAQv9JQHiJIni1vKaJeyJheUk/edit">(guía)</a></li>
+                    <li>Verificar último punto de la checklist <a href= "https://docs.google.com/document/d/1y29bRsTKUdlWsl0ceHXAQv9JQHiJIni1vKaJeyJheUk/edit">(guía)</a></li>
                 </ul>
             </td>
             <td>
