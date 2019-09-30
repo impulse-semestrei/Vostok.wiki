@@ -29,7 +29,7 @@
             </td>
             <td>
                 <ul>
-                    <li>Lluvia de modelos de diseño <a href= "https://docs.google.com/document/d/1DYuWRGrwwrE8kDSLC97sgDQJ-anWK3w72tnk2lmTI2g/edit">(guía)</a></li>
+                    <li>Lluvia de modelos de análisis<a href= "https://docs.google.com/document/d/1DYuWRGrwwrE8kDSLC97sgDQJ-anWK3w72tnk2lmTI2g/edit">(guía)</a></li>
                     <li>Definir Criterios de aceptación <a href= "https://docs.google.com/document/d/1DYuWRGrwwrE8kDSLC97sgDQJ-anWK3w72tnk2lmTI2g/edit">(guía)</a></li>
                 </ul>
             </td>
