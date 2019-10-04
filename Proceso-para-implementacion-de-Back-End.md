@@ -49,7 +49,7 @@
                    Abrir pestana de Trazabilidad con Código
                   </li>
                   <li>
-                   Llenar los campos con base a la legenda que se encuentra en dicha pestana
+                   Llenar los campos con base a la leyenda que se encuentra en dicha pestana
                   </li>
                 </ol>
             <td>
