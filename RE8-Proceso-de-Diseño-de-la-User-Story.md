@@ -75,7 +75,16 @@
             </td>
             <td>
                 <ul>
-                    <li>Diseñar Casos de prueba(guía)</li>
+                    <li>
+                       <ul>
+                         Diseñar Casos de prueba(guía). Hacer siempre casos para:
+                             <li>Models</li>
+<li>Urls</li>
+<li>Formas</li>
+<li>Views</li>
+<li>Interacción</li>
+                       </ul>
+                    </li>
                     <li>Llenar documento de tareas diarias.<a href= "https://docs.google.com/spreadsheets/d/1rWlbAj5fzmZHTxR93VE41dNnm6I5sa0-_P8jME8sHOY/edit">(guía)</a></li>
                 </ul>
             </td>
