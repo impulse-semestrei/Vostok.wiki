@@ -2,9 +2,8 @@
 * Implementar la solución previamente modelada del requerimiento
 
 # Criterios de entrada
-* Tener la US de 5 Agile Points priorizada
 * Que los responsables del desarrollo del requerimiento estén presentes
-* Que la US haya pasado el proceso de Análisis y Diseño, y el primer paquete de implementación (D1 y B1)
+* Que la US haya pasado el proceso de Análisis y Diseño
 
 # Tabla de especificación
 <table>
