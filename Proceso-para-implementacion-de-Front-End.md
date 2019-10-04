@@ -52,7 +52,7 @@
                   </li>
                 </ol>
             <td>
-               RM1.4
+               REQM sp1.4
             </td>
             </td>
         </tr>
