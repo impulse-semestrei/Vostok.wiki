@@ -68,6 +68,9 @@
                   </li>
                 </ol>
             <td>
+  <td>
+               RM1.4
+            </td>
         </tr>
     </tbody>
 </table>
