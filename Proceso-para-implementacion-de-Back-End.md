@@ -37,6 +37,24 @@
         </tr>
         <tr>
             <td>
+               2.- Actualizar matriz de trazabilidad
+            </td>
+            <td>
+                <ol>
+                  <li>
+                   Dirigirse a 'TU_Proyecto/RM/Administración US' en drive
+                  </li>
+                  <li>
+                   Abrir pestana de Trazabilidad con Código
+                  </li>
+                  <li>
+                   Llenar los campos con base a la legenda que se encuentra en dicha pestana
+                  </li>
+                </ol>
+            </td>
+        </tr>
+        <tr>
+            <td>
                 2.- Unit Test
             </td>
             <td>
