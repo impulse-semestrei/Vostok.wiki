@@ -68,7 +68,7 @@
                   </li>
                 </ol>
             <td>
-               RM1.4
+               REQM1.4
             </td>
         </tr>
     </tbody>
