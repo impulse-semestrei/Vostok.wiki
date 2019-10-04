@@ -29,7 +29,7 @@
             </td>
             <td>
                 <ul>
-                    <li>Desarrollar solución de Back-End (<a href="https://docs.google.com/document/d/1u8EwO1gVcBUiDmXpgr-7abOfZaaYP_0yuvzIDOloLWk/edit#bookmark=id.ngttq2cb29tj">Guía de Modelo Back-End</a>)</li>
+                    <li>Desarrollar solución de Back-End (<a href="https://docs.google.com/document/d/1XZEO-oCVZf2JE5hV4Hw-isW8lU5_s8YtMSFGAr5XZsw/edit#">Guía de Modelo Back-End</a>)</li>
                 </ul>
             </td>
             <td>
