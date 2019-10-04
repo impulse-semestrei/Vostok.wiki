@@ -3,7 +3,7 @@
 
 # Criterios de entrada
 * Que los responsables del desarrollo del requerimiento estén presentes
-* Guia de look and feel(<a href="https://docs.google.com/document/d/1yOK0PKUciCoiFjeFzzIoKlM4KgOPQM1cLlk7F_X61WQ/edit#">link</a>)
+* Guia de look and feel(<a href="https://docs.google.com/presentation/d/1AfmzmhWJUDePlRD8592KVDcojTCWdw0_i683oTYbj08/edit#slide=id.p">link</a>)
 * Back-End de US desarrollado
 
 # Tabla de especificación
