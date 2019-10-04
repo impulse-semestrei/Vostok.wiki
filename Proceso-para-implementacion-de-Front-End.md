@@ -29,7 +29,7 @@
             </td>
             <td>
                 <ul>
-                    <li>Desarrollar solución de Front-End (<a href="https://docs.google.com/document/d/1yOK0PKUciCoiFjeFzzIoKlM4KgOPQM1cLlk7F_X61WQ/edit#">Guía de Modelo Back-End</a>)</li>
+                    <li>Desarrollar solución de Front-End (<a href="https://docs.google.com/document/d/1yOK0PKUciCoiFjeFzzIoKlM4KgOPQM1cLlk7F_X61WQ/edit#">Guía de implementacion de Front-End</a>)</li>
                 </ul>
             </td>
             <td>
