@@ -78,7 +78,7 @@
             </td>
             <td>
                 <ul>
-                    <li>Desarrollo de unit testing para modelos, views, urls y formas que se diseñaron en la etapa de diseño(<a href="https://docs.google.com/document/d/1u8EwO1gVcBUiDmXpgr-7abOfZaaYP_0yuvzIDOloLWk/edit#bookmark=id.kmyye0obhate">Guía para Unit Testing)</li>
+                    <li>Desarrollo de unit testing para modelos, urls y formas que se diseñaron en la etapa de diseño(<a href="https://docs.google.com/document/d/1u8EwO1gVcBUiDmXpgr-7abOfZaaYP_0yuvzIDOloLWk/edit#bookmark=id.kmyye0obhate">Guía para Unit Testing)</li>
                 </ul>
             </td>
             <td>
