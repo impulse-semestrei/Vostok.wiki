@@ -52,6 +52,10 @@
                    Llenar los campos con base a la legenda que se encuentra en dicha pestana
                   </li>
                 </ol>
+            <td>
+               RM1.4
+            </td>
+
             </td>
         </tr>
         <tr>
