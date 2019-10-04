@@ -4,7 +4,6 @@
 # Criterios de entrada
 * Que los responsables del desarrollo del requerimiento estén presentes
 * Guia de look and feel(<a href="">link</a>)
-* Que la US haya pasado el proceso de Análisis y Diseño(<a href="">link</a>)
 
 # Tabla de especificación
 <table>
