@@ -30,7 +30,6 @@
             <td>
                 <ul>
                     <li>Desarrollar solución de Back-End (<a href="https://docs.google.com/document/d/1XZEO-oCVZf2JE5hV4Hw-isW8lU5_s8YtMSFGAr5XZsw/edit#">Guía de Modelo Back-End</a>)</li>
-                     <li>Desarrollar tests para models, views, urls y formas que se diseñaron en la etapa de diseño</li>
                 </ul>
             </td>
             <td>
@@ -64,7 +63,7 @@
             </td>
             <td>
                 <ul>
-                    <li>Desarrollo de unit testing (<a href="https://docs.google.com/document/d/1u8EwO1gVcBUiDmXpgr-7abOfZaaYP_0yuvzIDOloLWk/edit#bookmark=id.kmyye0obhate">Guía para Unit Testing)</li>
+                    <li>Desarrollo de unit testing para modelos, views, urls y formas que se diseñaron en la etapa de diseño(<a href="https://docs.google.com/document/d/1u8EwO1gVcBUiDmXpgr-7abOfZaaYP_0yuvzIDOloLWk/edit#bookmark=id.kmyye0obhate">Guía para Unit Testing)</li>
                 </ul>
             </td>
             <td>
