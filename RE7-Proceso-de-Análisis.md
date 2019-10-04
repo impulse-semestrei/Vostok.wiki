@@ -39,7 +39,7 @@
         </tr>
 <tr>
             <td>
-                1.- Validación y Verificación
+                2.- Validación y Verificación
             </td>
             <td>
                 <ul>
@@ -51,6 +51,23 @@
             <td>
                PPQA 2.1
             </td>
+<tr>
+            <td>
+                3.- Realizar trazabilidad
+            </td>
+             <td>
+                <ol>
+                  <li>
+                   Dirigirse a 'TU_Proyecto/RM/Administración US' en drive(<a href="https://docs.google.com/spreadsheets/d/11Jv9-5ql7a8VFPPJcOH73SzRU5equa4MaP6IjNcj3Sc/edit#gid=188728544">link a documento</a>)
+                  </li>
+                  <li>
+                   Abrir pestana de Trazabilidad con Código
+                  </li>
+                  <li>
+                   Llenar los campos con base a la leyenda que se encuentra en dicha pestana
+                  </li>
+                </ol>
+            <td>
         </tr>
     </tbody>
 </table>
