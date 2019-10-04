@@ -23,6 +23,20 @@
         </tr>
     </thead>
     <tbody>
+<tr>
+    <td>
+        1.- Preparar la integración
+    </td>
+    <td>
+        <ul>
+            <li>Hacer pull de develop</li>
+            <li>crear rama con el nombre usn_task</li>
+        </ul>
+    </td>
+    <td>
+      N.A.  
+    </td>
+</tr>
         <tr>
             <td>
                 1.- Solucion
