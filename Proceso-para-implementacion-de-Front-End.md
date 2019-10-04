@@ -3,6 +3,7 @@
 
 # Criterios de entrada
 * Que los responsables del desarrollo del requerimiento estén presentes
+* Guia de look and feel(<a href="">link</a>)
 * Que la US haya pasado el proceso de Análisis y Diseño(<a href="">link</a>)
 
 # Tabla de especificación
@@ -28,7 +29,7 @@
             </td>
             <td>
                 <ul>
-                    <li>Desarrollar solución de Front-End (<a href="https://docs.google.com/document/d/1XZEO-oCVZf2JE5hV4Hw-isW8lU5_s8YtMSFGAr5XZsw/edit#">Guía de Modelo Back-End</a>)</li>
+                    <li>Desarrollar solución de Front-End (<a href="https://docs.google.com/document/d/1yOK0PKUciCoiFjeFzzIoKlM4KgOPQM1cLlk7F_X61WQ/edit#">Guía de Modelo Back-End</a>)</li>
                 </ul>
             </td>
             <td>
