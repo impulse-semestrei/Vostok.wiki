@@ -30,6 +30,8 @@
             </td>
             <td>
                 <ul>
+                    <li>Hacer pull de develop</li>
+                   <li>Crear rama con especificacion de la task que se va a realizar</li>
                     <li>Desarrollar solución de Front-End (<a href="https://docs.google.com/document/d/1yOK0PKUciCoiFjeFzzIoKlM4KgOPQM1cLlk7F_X61WQ/edit#">Guía de implementacion de Front-End</a>)</li>
                 </ul>
             </td>
@@ -59,7 +61,7 @@
         </tr>
         <tr>
             <td>
-                2.- Unit Test
+                3.- Unit Test
             </td>
             <td>
                 <ul>
