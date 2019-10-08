@@ -58,5 +58,5 @@
 </table>
 
 # Resultado
-* Implementación del controlador de la User Story
+* Solucion de Back-End para US de entrada 
 * Matriz de trazabilidad actualizada(TU_Proyecto/RM/Administración US)
