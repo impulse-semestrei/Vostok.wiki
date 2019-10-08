@@ -76,5 +76,5 @@
 </table>
 
 # Resultado
-* Solucion de Back-End para US de entrada 
+* Solucion de Back-End para US de entrada (rama develop de cada proyecto)
 * Matriz de trazabilidad actualizada(TU_Proyecto/RM/Administración US)
