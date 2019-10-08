@@ -23,19 +23,7 @@
     </thead>
     <tbody>
 <tr>
-    <td>
-        1.- Preparar la integración
-    </td>
-    <td>
-        <ul>
-            <li>Aregar entrada en el documento de tareas diarias</li>
-            <li>Hacer pull de develop</li>
-            <li>crear rama con el nombre usn_task</li>
-        </ul>
-    </td>
-    <td>
-      N.A.  
-    </td>
+  
 </tr>
         <tr>
             <td>
@@ -44,33 +32,15 @@
             <td>
                 <ul>
                     <li>Desarrollar solución de Back-End (<a href="https://docs.google.com/document/d/1XZEO-oCVZf2JE5hV4Hw-isW8lU5_s8YtMSFGAr5XZsw/edit#">Guía de Modelo Back-End</a>)</li>
-                    <li>Verificar el código mientras se desarrolla (link)</li>
+                    <li> Realizar trazabilidad de requerimiento de la solucion de Back-End(<a href="https://docs.google.com/document/d/1_AmnR5JxwT5ZloNbgdUsfcnAWE2CmodqQuiX_yBvrnI/edit#">link a guia</a>)
                 </ul>
             </td>
             <td>
-              N.A.  
+                    REQM sp1.4  
             </td>
         </tr>
         <tr>
-            <td>
-               2.- Actualizar matriz de trazabilidad
-            </td>
-            <td>
-                <ol>
-                  <li>
-                   Dirigirse a 'TU_Proyecto/RM/Administración US' en drive(<a href="https://docs.google.com/spreadsheets/d/11Jv9-5ql7a8VFPPJcOH73SzRU5equa4MaP6IjNcj3Sc/edit#gid=188728544">link a documento</a>)
-                  </li>
-                  <li>
-                   Abrir pestana de Trazabilidad con Código
-                  </li>
-                  <li>
-                   Llenar los campos con base a la leyenda que se encuentra en dicha pestana
-                  </li>
-                </ol>
-            <td>
-               REQM sp1.4
-            </td>
-            </td>
+         
         </tr>
         <tr>
             <td>
@@ -79,6 +49,7 @@
             <td>
                 <ul>
                     <li>Desarrollo de unit testing para modelos (solo si se crearon funciones dentro del modelo o no hay formas), urls y formas que se diseñaron en la etapa de diseño(<a href="https://docs.google.com/document/d/1u8EwO1gVcBUiDmXpgr-7abOfZaaYP_0yuvzIDOloLWk/edit#bookmark=id.kmyye0obhate">Guía para Unit Testing). No olvides implementar las precondiciones de cada test case en tus pruebas.</li>
+                    <li>Realizar trazabilidad de requerimiento de la solucion de Testing(<a href="">link a guia</a>)</li>
                 </ul>
             </td>
             <td>
