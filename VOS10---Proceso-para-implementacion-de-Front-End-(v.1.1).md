@@ -75,3 +75,4 @@
 
 # Resultado
 * Front-End implementado de US de entrada
+* Matriz de trazabilidad actualizada(TU_Proyecto/RM/Administración US)
