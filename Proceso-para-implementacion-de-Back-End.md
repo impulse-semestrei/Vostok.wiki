@@ -22,8 +22,7 @@
         </tr>
     </thead>
     <tbody>
-<tr>
-  
+<tr> 
 </tr>
         <tr>
             <td>
@@ -40,7 +39,6 @@
             </td>
         </tr>
         <tr>
-         
         </tr>
         <tr>
             <td>
