@@ -64,7 +64,6 @@
             </td>
             <td>
                 <ul>
-                    
                     <li>Realizar integracion a la base line controlada de la US que se desarrollo (<a href="">link a proceso para integrar a git</a>)</li>
                 </ul>
             </td>
@@ -72,7 +71,6 @@
                REQM sp1.5
             </td>
         </tr>
-
     </tbody>
 </table>
 
