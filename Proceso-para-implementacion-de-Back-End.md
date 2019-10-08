@@ -2,9 +2,8 @@
 * Implementar la solución previamente modelada del requerimiento
 
 # Criterios de entrada
-* Que los responsables del desarrollo del requerimiento estén presentes
-* US
-* Que la US haya pasado el proceso de Análisis y Diseño
+* US a desarrollar 
+* Que la US de entrada haya pasado el proceso de Análisis y Diseño
 
 # Tabla de especificación
 <table>
