@@ -91,3 +91,4 @@
 
 # Resultado
 * Implementación del controlador de la User Story
+* Matriz de trazabilidad actualizada(TU_Proyecto/RM/Administración US)
