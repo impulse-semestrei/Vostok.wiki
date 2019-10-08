@@ -48,7 +48,7 @@
                 <ul>
                     <li>Desarrollo de unit testing (<a href="https://docs.google.com/document/d/1W39J_QMTyXQ77npKg3N7NVKqi-fABQEWMAV0yOFRL-4/edit"> link a guia</a>)</li>
                     <li>Aprobacion de tests(el 100% tests deben de pasar)</li>
-                    <li>Realizar trazabilidad de requerimiento de la solucion de Testing(<a href="">link a guia</a>)</li>
+                    <li>Realizar trazabilidad de requerimiento de la solucion de Testing(<a href="https://docs.google.com/document/d/1Lzua--qdy1XCBiG4JUIy0_1VPBGG75d-Ii9ZRryvMH4/edit#">link a guia</a>)</li>
                 </ul>
             </td>
             <td>
