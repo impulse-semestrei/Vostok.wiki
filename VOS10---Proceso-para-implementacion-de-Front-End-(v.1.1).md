@@ -3,6 +3,7 @@
 
 # Criterios de entrada
 * Que los responsables del desarrollo del requerimiento estén presentes
+* Guía de código de Front-End. [(link)](https://github.com/impulse-semestrei/Vostok/wiki/Gu%C3%ADa-para-trabajar-con-el-front-end-del-Dashboard)
 * Guia de look and feel(<a href="https://docs.google.com/presentation/d/1AfmzmhWJUDePlRD8592KVDcojTCWdw0_i683oTYbj08/edit#slide=id.p">link</a>)
 * Back-End de US desarrollado
 
