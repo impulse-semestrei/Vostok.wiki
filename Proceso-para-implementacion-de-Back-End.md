@@ -47,13 +47,31 @@
             <td>
                 <ul>
                     <li>Desarrollo de unit testing (<a href="https://docs.google.com/document/d/1W39J_QMTyXQ77npKg3N7NVKqi-fABQEWMAV0yOFRL-4/edit"> link a guia</a>)</li>
+                    <li>Aprobacion de tests(el 100% tests deben de pasar)</li>
                     <li>Realizar trazabilidad de requerimiento de la solucion de Testing(<a href="">link a guia</a>)</li>
+                </ul>
+            </td>
+            <td>
+                REQM sp1.4  
+            </td>
+        </tr>
+ <tr>
+        </tr>
+        <tr>
+            <td>
+                3.- Verificacion de implementacion de back-end de US
+            </td>
+            <td>
+                <ul>
+                    <li>Verificar back-end de la US esta desarrollado al 100% con base en acceptance criteria de dicha US (debe de cumplir el 100% de el acceptance criteria)</a></li>
+                    <li>Realizar integracion a la base line controlada de la US que se desarrollo (<a href="">link a proceso para integrar a git</a>)</li>
                 </ul>
             </td>
             <td>
                 VER 1.3
             </td>
         </tr>
+
     </tbody>
 </table>
 
