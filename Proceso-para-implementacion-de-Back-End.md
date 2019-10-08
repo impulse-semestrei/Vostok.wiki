@@ -31,11 +31,12 @@
             <td>
                 <ul>
                     <li>Desarrollar solución de Back-End (<a href="https://docs.google.com/document/d/1XZEO-oCVZf2JE5hV4Hw-isW8lU5_s8YtMSFGAr5XZsw/edit#">Guía de Modelo Back-End</a>)</li>
+                   <li>Verificar back-end de la US esta desarrollado al 100% con base en acceptance criteria de dicha US (debe de cumplir el 100% de el acceptance criteria)</a></li>
                     <li> Realizar trazabilidad de requerimiento de la solucion de Back-End(<a href="https://docs.google.com/document/d/1_AmnR5JxwT5ZloNbgdUsfcnAWE2CmodqQuiX_yBvrnI/edit#">link a guia</a>)
                 </ul>
             </td>
             <td>
-                    REQM sp1.4  
+                    REQM sp1.4 , VER 1.3 
             </td>
         </tr>
         <tr>
@@ -59,16 +60,16 @@
         </tr>
         <tr>
             <td>
-                3.- Verificacion de implementacion de back-end de US
+                3.- Integracion
             </td>
             <td>
                 <ul>
-                    <li>Verificar back-end de la US esta desarrollado al 100% con base en acceptance criteria de dicha US (debe de cumplir el 100% de el acceptance criteria)</a></li>
+                    
                     <li>Realizar integracion a la base line controlada de la US que se desarrollo (<a href="">link a proceso para integrar a git</a>)</li>
                 </ul>
             </td>
             <td>
-                VER 1.3
+               REQM sp1.5
             </td>
         </tr>
 
