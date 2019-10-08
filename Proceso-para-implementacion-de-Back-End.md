@@ -29,6 +29,7 @@
     </td>
     <td>
         <ul>
+            <li>Aregar entrada en el documento de tareas diarias</li>
             <li>Hacer pull de develop</li>
             <li>crear rama con el nombre usn_task</li>
         </ul>
