@@ -3,10 +3,9 @@
 * Tener una visión clara cómo se va a desarrollar la solución.
 
 # Criterios de entrada
-* Entender el análisis.
-* Herraminetas disponibles (pizarrón, comutadora, etc.)
-* Miembros encargados presentes.
-* Documento de análisis.
+* US a disenar
+* dicha US debio haber pasado por el proceso de analisis de User Story
+
     
 
 # Tabla de especificación
