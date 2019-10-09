@@ -2,9 +2,7 @@
 * Entender User Story.
 
 # Criterios de entrada
-* User Story con Necesidad.
-* Herraminetas disponibles (pizarrón, comutadora, etc.)
-* Miembros encargados presente.
+* User Story 
     
 
 # Tabla de especificación
