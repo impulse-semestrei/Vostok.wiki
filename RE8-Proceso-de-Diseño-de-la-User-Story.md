@@ -76,7 +76,7 @@
                 <ul>
                     <li>
                        <ul>
-                         Diseñar Casos de prueba(guía). Hacer siempre casos para:
+                         Diseñar Casos de prueba(<a href="https://docs.google.com/document/d/1y29bRsTKUdlWsl0ceHXAQv9JQHiJIni1vKaJeyJheUk/edit">guía</a>). Hacer siempre casos para:
                              <li>Models</li>
 <li>Urls</li>
 <li>Formas</li>
