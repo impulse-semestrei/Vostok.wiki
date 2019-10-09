@@ -30,7 +30,7 @@
             </td>
             <td>
                 <ul>
-                    <li>Desarrollar solución de Back-End (<a href="https://docs.google.com/document/d/1XZEO-oCVZf2JE5hV4Hw-isW8lU5_s8YtMSFGAr5XZsw/edit#">Guía de Modelo Back-End</a>)</li>
+                    <li>Desarrollar solución de Back-End (<a href="https://docs.google.com/document/d/1XZEO-oCVZf2JE5hV4Hw-isW8lU5_s8YtMSFGAr5XZsw/edit#">Guía de Implementacion de  Back-End</a>)</li>
                    <li>Verificar back-end de la US esta desarrollado al 100% con base en acceptance criteria de dicha US (debe de cumplir el 100% de el acceptance criteria)</a></li>
                     <li> Realizar trazabilidad de requerimiento de la solucion de Back-End(<a href="https://docs.google.com/document/d/1_AmnR5JxwT5ZloNbgdUsfcnAWE2CmodqQuiX_yBvrnI/edit#">link a guia</a>)
                 </ul>
