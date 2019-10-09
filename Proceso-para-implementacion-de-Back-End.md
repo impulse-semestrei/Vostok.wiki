@@ -64,7 +64,7 @@
             </td>
             <td>
                 <ul>
-                    <li>Realizar integracion a la base line controlada de la US que se desarrollo (<a href="">link a proceso para integrar a git</a>)</li>
+                    <li>Realizar integracion a la base line controlada de la US que se desarrollo (<a href="https://github.com/impulse-semestrei/IMPULSE/wiki/DEP25-Uso-de-git-para-hacer-peticiones-de-cambios-(V1.0)">link a proceso para integrar a git</a>)</li>
                     <li>Cambiar de status a "controlado" el registro de la US que se acaba de integrar en el archivo: Tu_Proyecto/RM/Administracion de US en la "sheet" de trazabilidad con codigo
                 </ul>
             </td>
