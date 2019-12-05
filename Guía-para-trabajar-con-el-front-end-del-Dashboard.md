@@ -1,3 +1,6 @@
+# Objetivo
+Estandarizar el resultado del trabajo de front-end para asegurar calidad y propio funcionamiento.
+
 # Tener el espacio para crear archivos de HTML
 ### 1. Si se necesita crear un archivo HTML, debe de ir en el folder del app relevante al HTML.
 1. Para hacer esto, diríjase a su aplicación, y cree un nuevo folder llamado "templates". Si ya existe, ábralo.
